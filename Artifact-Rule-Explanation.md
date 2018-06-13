@@ -1,6 +1,7 @@
+*Figure 1: An example artifact rule list*
 ![](https://raw.githubusercontent.com/wiki/brendon-colburn/d365-artifact-management/exampleartifactrulelist.png)
 
-*Figure 4: An example artifact rule*
+*Figure 2: An example artifact rule*
 ![](https://raw.githubusercontent.com/wiki/brendon-colburn/d365-artifact-management/exampleartifactrule.png)
 
 An Artifact Rule is an entity record that defines a scenario in which an artifact should be created along with details about metadata that should be populated on the generated artifact.  The list of Artifact Rules is the engine that drives Artifact Management Solution in a given Dynamics 365 CE Organization.  Artifact Rules consist of the following attributes:
