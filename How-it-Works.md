@@ -3,7 +3,8 @@
 
 Take a moment to familiarize yourself with all the solution components shown above.  I will now give an explanation of what each component brings to the Artifact Management Framework. 
 
-Jump to the following Components: [Artifact](https://github.com/brendon-colburn/d365-artifact-management/wiki/How-it-Works#artifact) | [Artifact Rule](https://github.com/brendon-colburn/d365-artifact-management/wiki/How-it-Works#artifact-rule) | [Artifact OnCreate Account](https://github.com/brendon-colburn/d365-artifact-management/wiki/How-it-Works#artifact-oncreate-account) |
+Jump to the following Components: [Artifact](https://github.com/brendon-colburn/d365-artifact-management/wiki/How-it-Works#artifact) | [Artifact Rule](https://github.com/brendon-colburn/d365-artifact-management/wiki/How-it-Works#artifact-rule) | [Artifact OnCreate Account](https://github.com/brendon-colburn/d365-artifact-management/wiki/How-it-Works#artifact-oncreate-account) | [Artifact OnCreate Case](https://github.com/brendon-colburn/d365-artifact-management/wiki/How-it-Works#artifact-oncreate-case) | [Artifact Types](https://github.com/brendon-colburn/d365-artifact-management/wiki/How-it-Works#artifact-types) | [Artifact Update Case](https://github.com/brendon-colburn/d365-artifact-management/wiki/How-it-Works#artifact-update-case) | [Artifact Upload Check](https://github.com/brendon-colburn/d365-artifact-management/wiki/How-it-Works#artifact-upload-check) | [MCS.ArtifactManagement](https://github.com/brendon-colburn/d365-artifact-management/wiki/How-it-Works#mcs.artifactmanagement) | [Delete of Account SDK Message Processing Step](https://github.com/brendon-colburn/d365-artifact-management/wiki/How-it-Works#delete-of-account-sdk-message-processing-step) | [Delete of Case SDK Message Processing Step](https://github.com/brendon-colburn/d365-artifact-management/wiki/How-it-Works#delete-of-case-sdk-message-processing-step)
+
 
 ## Artifact
 *Figure 2: An example artifact*
@@ -46,9 +47,9 @@ The Artifact is an entity that gets created, updated, and deleted based on defin
 ## MCS.ArtifactManagement
 
 
-## MCS.ArtifactManagement.ProcessingDelete: Delete of account
+## Delete of Account SDK Message Processing Step
 	
 
-## MCS.ArtifactManagement.ProcessingDelete: Delete of case
+## Delete of Case SDK Message Processing Step
 	
 
