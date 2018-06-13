@@ -1,6 +1,6 @@
 ## Introduction
 
-![](https://raw.githubusercontent.com/wiki/brendon-colburn/d365-artifact-management//SolutionComponents_1_0_0_1.png)
+![](https://raw.githubusercontent.com/wiki/brendon-colburn/d365-artifact-management/SolutionComponents_1_0_0_1.png)
 
 Take a moment to familiarize yourself with all the solution components shown above.  Jump to the following links for descriptions of components: [Artifact](Artifact-Explanation) | [Artifact Rule](Artifact-Rule-Explanation) | [Artifact Upload Check](Artifact-Upload-Check) | [MCS.ArtifactManagement](MCS.ArtifactManagement)
 
