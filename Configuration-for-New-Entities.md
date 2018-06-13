@@ -19,3 +19,5 @@ Out of the box the Artifact Management Framework comes equipped to handle rules 
 5. Specify the schema name of the lookup on the configured entity that points back to a case.
 6. Specify the schema name of configuration entity lookup that lives on the Artifact Entity.
 7. Activate the workflow
+
+## Adding the OnUpdate Workflow
