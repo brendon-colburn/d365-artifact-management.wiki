@@ -23,15 +23,13 @@ The Artifact is an entity that gets created, updated, and deleted based on defin
 * Owner - When triggered by the portal this should be SYSTEM, when a system user makes a change that generates an artifact they are the owner
 * Notes Section - Where the file is attached to the artifact
 
+## Artifact Rule
 
 
 ## Artifact OnCreate Account
 
 
 ## Artifact OnCreate Case
-
-
-## Artifact Rule
 
 
 ## Artifact Types
