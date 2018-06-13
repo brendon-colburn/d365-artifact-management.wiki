@@ -3,7 +3,7 @@
 
 Take a moment to familiarize yourself with all the solution components shown above.  I will now give an explanation of what each component brings to the Artifact Management Framework. 
 
-Jump to the following Components: [Artifact](https://github.com/brendon-colburn/d365-artifact-management/wiki/How-it-Works#Artifact) | [Artifact Rule](https://github.com/brendon-colburn/d365-artifact-management/wiki/How-it-Works#ArtifactRule) | [Artifact OnCreate Account](https://github.com/brendon-colburn/d365-artifact-management/wiki/How-it-Works#ArtifactOnCreateAccount) |
+Jump to the following Components: [Artifact](https://github.com/brendon-colburn/d365-artifact-management/wiki/How-it-Works#artifact) | [Artifact Rule](https://github.com/brendon-colburn/d365-artifact-management/wiki/How-it-Works#artifact-rule) | [Artifact OnCreate Account](https://github.com/brendon-colburn/d365-artifact-management/wiki/How-it-Works#artifact-oncreate-account) |
 
 ## Artifact
 *Figure 2: An example artifact*
