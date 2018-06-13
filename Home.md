@@ -7,6 +7,6 @@ Take a moment to familiarize yourself with all the solution components shown abo
 ## Configuration
 
 The configuration of the Artifact Management Framework can be described using these pages:
-* [Configuration of Artifact Types](wiki/Configuration-of-Artifact-Types) - This page describes how to configure artifact types to match your organization's needs.
-* [Configuration for OOB Entities](wiki/Configuration-for-OOB-Entities) - This page describes how to configure rules regarding the Case, Account, and Contact entities.
-* [Configuration for New Entities](wiki/Configuration-for-New-Entities) - This page describes how to configure rules regarding a new entity of your choosing.
+* [Configuration of Artifact Types](Configuration-of-Artifact-Types) - This page describes how to configure artifact types to match your organization's needs.
+* [Configuration for OOB Entities](Configuration-for-OOB-Entities) - This page describes how to configure rules regarding the Case, Account, and Contact entities.
+* [Configuration for New Entities](Configuration-for-New-Entities) - This page describes how to configure rules regarding a new entity of your choosing.
