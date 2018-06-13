@@ -1,12 +1,12 @@
 ## Introduction
 
-![](https://raw.githubusercontent.com/wiki/brendon-colburn/d365-artifact-management/SolutionComponents_1_0_0_1.png)
+![](../SolutionComponents_1_0_0_1.png)
 
-Take a moment to familiarize yourself with all the solution components shown above.  Jump to the following links for descriptions of components: [Artifact](wiki/Artifact-Explanation) | [Artifact Rule](https://github.com/brendon-colburn/d365-artifact-management/wiki/Artifact-Rule-Explanation) | [Artifact Upload Check](https://github.com/brendon-colburn/d365-artifact-management/wiki/Artifact-Upload-Check) | [MCS.ArtifactManagement](https://github.com/brendon-colburn/d365-artifact-management/wiki/MCS.ArtifactManagement)
+Take a moment to familiarize yourself with all the solution components shown above.  Jump to the following links for descriptions of components: [Artifact](wiki/Artifact-Explanation) | [Artifact Rule](wiki/Artifact-Rule-Explanation) | [Artifact Upload Check](wiki/Artifact-Upload-Check) | [MCS.ArtifactManagement](wiki/MCS.ArtifactManagement)
 
 ## Configuration
 
 The configuration of the Artifact Management Framework can be described using these pages:
-* [Configuration of Artifact Types](https://github.com/brendon-colburn/d365-artifact-management/wiki/Configuration-of-Artifact-Types) - This page describes how to configure artifact types to match your organization's needs.
-* [Configuration for OOB Entities](https://github.com/brendon-colburn/d365-artifact-management/wiki/Configuration-for-OOB-Entities) - This page describes how to configure rules regarding the Case, Account, and Contact entities.
-* [Configuration for New Entities](https://github.com/brendon-colburn/d365-artifact-management/wiki/Configuration-for-New-Entities) - This page describes how to configure rules regarding a new entity of your choosing.
+* [Configuration of Artifact Types](wiki/Configuration-of-Artifact-Types) - This page describes how to configure artifact types to match your organization's needs.
+* [Configuration for OOB Entities](wiki/Configuration-for-OOB-Entities) - This page describes how to configure rules regarding the Case, Account, and Contact entities.
+* [Configuration for New Entities](wiki/Configuration-for-New-Entities) - This page describes how to configure rules regarding a new entity of your choosing.
