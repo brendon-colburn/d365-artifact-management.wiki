@@ -6,7 +6,7 @@ Take a moment to familiarize yourself with all the solution components shown abo
 
 ## Configuration
 
-The configuration of the Artifact Management Framework can be currently described using three distinct paths. They are:
+The configuration of the Artifact Management Framework can be described using these pages:
 * [Configuration of Artifact Types](https://github.com/brendon-colburn/d365-artifact-management/wiki/Configuration-of-Artifact-Types) - This page describes how to configure artifact types to match your organization's needs.
 * [Configuration for OOB Entities](https://github.com/brendon-colburn/d365-artifact-management/wiki/Configuration-for-OOB-Entities) - This page describes how to configure rules regarding the Case, Account, and Contact entities.
 * [Configuration for New Entities](https://github.com/brendon-colburn/d365-artifact-management/wiki/Configuration-for-New-Entities) - This page describes how to configure rules regarding a new entity of your choosing.
