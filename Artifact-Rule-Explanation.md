@@ -15,10 +15,7 @@ An Artifact Rule is an entity record that defines a scenario in which an artifac
 > Note: If you leave the question identifier and success indicators blank, this rule will generate and artifact every time a parent/related record is created.
 * Specifier Lookup - If necessary, a specifier lookup can be provided that states that the Association of the artifact should be populated using a related record to the parent record using the lookup schema name
 * Specifier - Dictates the Association of the generated artifact. Executes in 3 contexts:
-> Static - Entering a specifier that is surrounded with "quotes" a string literal is set as the association of the generated artifact.
-
-> Parent/Related Record Specific - If the specifier doesn't require a lookup (the attribute lives on the parent/related record) entering the the schema name of the attribute results in it's value being populated as the association of the generated artifact.
-
-> Lookup Specific - If a specifier lookup is provided, the schema name specified results in the attribute value on the lookup record populating the generated artifact
-
+  - Static - Entering a specifier that is surrounded with "quotes" a string literal is set as the association of the generated artifact.
+  - Parent/Related Record Specific - If the specifier doesn't require a lookup (the attribute lives on the parent/related record) entering the the schema name of the attribute results in it's value being populated as the association of the generated artifact.
+  - Lookup Specific - If a specifier lookup is provided, the schema name specified results in the attribute value on the lookup record populating the generated artifact
 * Portal Comments / Instructions - The detailed instructions to be populated for all artifact generated under this rule
