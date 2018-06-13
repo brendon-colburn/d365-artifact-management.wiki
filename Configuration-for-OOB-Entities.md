@@ -4,5 +4,5 @@ For out of the box entities such as Cases and Accounts, all the necessary Workfl
 2. Click the View link next to Records Fields Change
 3. Add the fields that you wish to listen for with Artifact Management
 4. Reactivate the Workflow
-5. For each field added above create Artifact Rule(s) (*for assistance with creating artifact rules refer to [Artifact Rule Explanation](wiki/Artifact-Rule-Explanation))*
+5. For each field added above create Artifact Rule(s) (*for assistance with creating artifact rules refer to [Artifact Rule Explanation](Artifact-Rule-Explanation))*
 6. Test your work by making a change to the entity in question to the fields that should result in artifact generation.
