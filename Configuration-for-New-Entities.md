@@ -1,4 +1,3 @@
-#
 When configuring Artifact Management for new entities none of the necessary relationships, Workflows, or SDK Message Processing steps exist.  As a result, the process for using Artifact Management is more involved in that the configurer needs to create the elements prior to creating Artifact Rules.  Follow these steps to configure Artifact Management for a new Entity:
 
 ## Adding the Necessary Relationships
