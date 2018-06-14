@@ -51,7 +51,10 @@ The images above show the configuration of an example OnUpdate Workflow for a cu
 
 When an entity is deleted that could have child Artifacts records it is desired that those child artifacts are deleted.  Since artifacts have multiple relationships that could be considered parental, and Dynamics 365 doesn't support cascade delete for mulitple parents, the ProcessingDelete plugin was built to handle this use case.  
 
-To configure Artifact Management on your entity you will need to register a new step to the ProcessingDelete plugin as shown in Figure 2 above.
+To configure Artifact Management on your entity you will need to register a new step to the ProcessingDelete plugin as shown in Figure 2 above.. with the following changes:
+
+1. Primary entity should match the entity you are enabling Artifact Management for.
+2. Unsecure Configuration block should contain the lookup schema name of your entity that lives on the artifact entity.
 
 ## After Configuration for New Entity(s)
 
