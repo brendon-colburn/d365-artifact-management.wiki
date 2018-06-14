@@ -29,3 +29,17 @@ Out of the box the Artifact Management Framework comes equipped to handle rules 
 
 *Figure 2: The input parameters of the OnUpdate Custom Workflow Activity*
 ![image failed to render](https://raw.githubusercontent.com/wiki/brendon-colburn/d365-artifact-management/onupdateworfklowparams1.png)
+
+The images above show the configuration of an example OnUpdate Workflow for a custom entity called Expense.  To make an OnUpdate Workflow for your own entity we will mimick the images by doing the following:
+
+1. Create a new workflow in your Dynamics 365 CE Organization that runs in the context of the entity you wish to use Artifact Management on.
+2. Select the checkbox by record fields change.
+3. Click the View link and select the fields you want to listen for on change with artifact rules.
+4. Add the MCS.ArtifactManagement.ProcessingOnChange Custom Workflow Activity as a step
+5. Click View Properties on the step once it shows.
+6. Specify the schema name of the lookup on the configured entity that points back to a case.
+7. Specify the schema name of configuration entity lookup that lives on the Artifact Entity.
+8. Activate the workflow.
+
+## Adding SDK Message Processing Steps
+
