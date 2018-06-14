@@ -43,3 +43,19 @@ The images above show the configuration of an example OnUpdate Workflow for a cu
 
 ## Adding SDK Message Processing Steps
 
+*Figure 1: The Plugin Registration Tool focused on ProcessingDelete Plugin*
+![image failed to render](https://raw.githubusercontent.com/wiki/brendon-colburn/d365-artifact-management/sdkmessageprocessstep1.png)
+
+*Figure 2: Registering a new step on ProcessingDelete Plugin*
+![image failed to render](https://raw.githubusercontent.com/wiki/brendon-colburn/d365-artifact-management/sdkmessageprocessstep2.png)
+
+When an entity is deleted that could have child Artifacts records it is desired that those child artifacts are deleted.  Since artifacts have multiple relationships that could be considered parental, and Dynamics 365 doesn't support cascade delete for mulitple parents, the ProcessingDelete plugin was built to handle this use case.  
+
+To configure Artifact Management on your entity you will need to register a new step to the ProcessingDelete plugin as shown in Figure 2 above.
+
+## After Configuration for New Entity(s)
+
+After you have completed all the above steps for your new entity(s) there are two remaining steps for configuration:
+
+1. For each attribute selected during OnUpdate Workflow Creation, and for artifacts you want generated OnCreate, create Artifact Rule(s) (*for assistance with creating artifact rules refer to [Artifact Rule Explanation](Artifact-Rule-Explanation))*
+2. Test your work by making a change to the entity in question to the attributes that should result in artifact generation.
