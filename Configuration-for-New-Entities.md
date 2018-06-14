@@ -25,7 +25,7 @@ Out of the box the Artifact Management Framework comes equipped to handle rules 
 ## Adding the OnUpdate Workflow
 
 *Figure 1: An example OnUpdate Workflow*
-![image failed to render](https://raw.githubusercontent.com/wiki/brendon-colburn/d365-artifact-management/onupdateworfklow.png)
+![image failed to render](https://raw.githubusercontent.com/wiki/brendon-colburn/d365-artifact-management/workflowonupdate.png)
 
 *Figure 2: The input parameters of the OnUpdate Custom Workflow Activity*
 ![image failed to render](https://raw.githubusercontent.com/wiki/brendon-colburn/d365-artifact-management/onupdateworfklowparams1.png)
